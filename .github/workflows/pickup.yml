@@ -1,0 +1,33 @@
+# 各サイトの新着を集約して docs/data/pickup.json を更新する。
+name: Update pickup
+
+on:
+  schedule:
+    # 毎日 03:10 JST（18:10 UTC）
+    - cron: "10 18 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  pickup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Build pickup.json
+        run: python3 tools/build_pickup.py
+      - name: Commit if changed
+        run: |
+          if git diff --quiet -- docs/data/pickup.json; then
+            echo "No changes."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data/pickup.json
+          git commit -m "Update pickup.json"
+          git push
