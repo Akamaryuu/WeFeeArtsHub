@@ -24,50 +24,88 @@ gtag('config', 'G-0GS730LWDG');
 </head>
 <body>
 <main class="portal">
-  <h1>WeFeeArts</h1>
-  <p class="tagline">論理を磨き、情熱を絶やさず、一生モノの『絆』を。<br>note・ブログ・SNSなど、WeFeeArtsの活動への入口です。</p>
+  <!-- ① ヒーロー -->
+  <header class="hero">
+    <h1>WeFeeArts</h1>
+    <p class="tagline">論理を磨き、情熱を絶やさず、一生モノの『絆』を。</p>
+    <p class="subtext">note・ブログ・SNSなど、WeFeeArtsの活動への入口です。</p>
+  </header>
 
-  <nav class="cards">
-    <a class="card" href="https://note.com/wefeearts">
-      <span class="card-title">note</span>
-      <span class="card-desc">講師の現場から — 研修・教育・技術の発信はこちら</span>
-    </a>
-    <a class="card" href="/WeFeeArtsBlogs/">
-      <span class="card-title">ブログ（赤魔龍の工房）</span>
-      <span class="card-desc">ゲーム日誌・実験ログ・雑記の置き場</span>
-    </a>
-    <a class="card" href="/WeFeeArtsLibrary/">
-      <span class="card-title">WeFeeArtsLibrary</span>
-      <span class="card-desc">天空の図書館 — リンクと知識の蔵書棚</span>
-    </a>
-    <a class="card" href="/WeFeeArtsGameLibrary/">
-      <span class="card-title">WeFeeArtsGameLibrary</span>
-      <span class="card-desc">所持ゲームの電子ライブラリ</span>
-    </a>
-    <a class="card" href="/WeFeeArtsLaboratory/">
-      <span class="card-title">WeFeeArtsLaboratory</span>
-      <span class="card-desc">試作と制作の公開場</span>
-    </a>
-    <a class="card" href="/WeFeeArtsNextLab/">
-      <span class="card-title">WeFeeArtsNextLab</span>
-      <span class="card-desc">Next.jsの実験場</span>
-    </a>
-    <a class="card" href="https://x.com/wefeearts">
-      <span class="card-title">X</span>
-      <span class="card-desc">@wefeearts — 告知と断片</span>
-    </a>
-    <a class="card" href="https://www.youtube.com/@WeFeeArts">
-      <span class="card-title">YouTube</span>
-      <span class="card-desc">WeFeeArts Channel</span>
-    </a>
-    <!-- 仕事側Pagesが決まったらここに1枚追加:
-    <a class="card" href="WORK_PAGES_URL">
-      <span class="card-title">仕事・実績</span>
-      <span class="card-desc">業務のご相談・実績はこちら</span>
-    </a>
-    -->
+  <!-- ② 注目ピックアップ & おすすめ入口 -->
+  <section class="pickup" id="pickup" hidden>
+    <h2 class="section-title">注目ピックアップ</h2>
+    <p class="section-lead">各サイトの新着を、更新日の新しい順に並べています。</p>
+    <div class="pickup-cards" id="pickup-cards"></div>
+    <ul class="pickup-list" id="pickup-list"></ul>
+  </section>
+
+  <nav class="quick-guide" aria-label="目的別クイックガイド">
+    <a href="https://note.com/wefeearts">教育・技術の知見を知りたい方 → note（講師の現場から）</a>
+    <a href="/WeFeeArtsLaboratory/">作ったアプリや試作品を触りたい方 → WeFeeArtsLaboratory</a>
+    <a href="/WeFeeArtsBlogs/">日々の開発・ゲームログを読みたい方 → ブログ（赤魔龍の工房）</a>
   </nav>
 
+  <!-- ③ メインリンク一覧（目的別3ゾーン） -->
+  <section class="zone">
+    <h2 class="section-title">読む・学ぶ</h2>
+    <p class="section-lead">教育・技術の解説や、日々の実験・ゲーム日誌を読みたい方はこちら</p>
+    <nav class="cards">
+      <a class="card" href="https://note.com/wefeearts">
+        <span class="card-title">note</span>
+        <span class="card-desc">講師の現場から — 研修・教育・技術の発信はこちら</span>
+      </a>
+      <a class="card" href="/WeFeeArtsBlogs/">
+        <span class="card-title">ブログ（赤魔龍の工房）</span>
+        <span class="card-desc">ゲーム日誌・実験ログ・雑記の置き場</span>
+      </a>
+      <a class="card" href="/WeFeeArtsLibrary/">
+        <span class="card-title">WeFeeArtsLibrary</span>
+        <span class="card-desc">天空の図書館 — リンクと知識の蔵書棚</span>
+      </a>
+    </nav>
+  </section>
+
+  <section class="zone">
+    <h2 class="section-title">触る・遊ぶ</h2>
+    <p class="section-lead">実際に動くWebアプリ・試作品に触れたり、ゲーム蔵書を覗きたい方はこちら</p>
+    <nav class="cards">
+      <a class="card" href="/WeFeeArtsLaboratory/">
+        <span class="card-title">WeFeeArtsLaboratory</span>
+        <span class="card-desc">試作と制作の公開場</span>
+      </a>
+      <a class="card" href="/WeFeeArtsNextLab/">
+        <span class="card-title">WeFeeArtsNextLab</span>
+        <span class="card-desc">Next.jsの実験場</span>
+      </a>
+      <a class="card" href="/WeFeeArtsGameLibrary/">
+        <span class="card-title">WeFeeArtsGameLibrary</span>
+        <span class="card-desc">所持ゲームの電子ライブラリ</span>
+      </a>
+    </nav>
+  </section>
+
+  <section class="zone">
+    <h2 class="section-title">つながる・見る</h2>
+    <p class="section-lead">最新情報のフォローや動画コンテンツのチェックはこちら</p>
+    <nav class="cards">
+      <a class="card" href="https://x.com/wefeearts">
+        <span class="card-title">X</span>
+        <span class="card-desc">@wefeearts — 告知と断片</span>
+      </a>
+      <a class="card" href="https://www.youtube.com/@WeFeeArts">
+        <span class="card-title">YouTube</span>
+        <span class="card-desc">WeFeeArts Channel</span>
+      </a>
+      <!-- 仕事側Pagesが決まったらここに1枚追加:
+      <a class="card" href="WORK_PAGES_URL">
+        <span class="card-title">仕事・実績</span>
+        <span class="card-desc">業務のご相談・実績はこちら</span>
+      </a>
+      -->
+    </nav>
+  </section>
+
+  <!-- ④ フッター -->
   <footer>
     <p>© WeFeeArts</p>
   </footer>
@@ -78,6 +116,52 @@ function wfThemeNow(){var t=document.documentElement.getAttribute('data-theme');
 function wfThemeBtn(){var b=document.querySelector('.theme-toggle');if(b)b.textContent=wfThemeNow()==='dark'?'\u2600\uFE0F':'\uD83C\uDF19';}
 function wfToggleTheme(){var n=wfThemeNow()==='dark'?'light':'dark';document.documentElement.setAttribute('data-theme',n);try{localStorage.setItem('wf-theme',n);}catch(e){}wfThemeBtn();}
 wfThemeBtn();
+</script>
+<script>
+// 注目ピックアップ: tools/build_pickup.py が生成する data/pickup.json を描画する。
+// 上位2件は強調カード、残りは新着リスト。取得失敗時は枠ごと非表示（ページは壊れない）。
+(function(){
+  function fmtDate(iso){
+    var d=new Date(iso);
+    if(isNaN(d))return '';
+    return d.getFullYear()+'/'+(d.getMonth()+1)+'/'+d.getDate();
+  }
+  function el(tag,cls,text){
+    var e=document.createElement(tag);
+    if(cls)e.className=cls;
+    if(text)e.textContent=text;
+    return e;
+  }
+  fetch('data/pickup.json')
+    .then(function(r){if(!r.ok)throw new Error(r.status);return r.json();})
+    .then(function(data){
+      var items=(data&&data.items)||[];
+      if(!items.length)return;
+      var cards=document.getElementById('pickup-cards');
+      var list=document.getElementById('pickup-list');
+      items.slice(0,2).forEach(function(it){
+        var a=el('a','card pickup-card');
+        a.href=it.url;
+        a.appendChild(el('span','pickup-badge','PICK UP'));
+        a.appendChild(el('span','card-title',it.title));
+        if(it.description)a.appendChild(el('span','card-desc',it.description));
+        a.appendChild(el('span','pickup-meta',it.site+' ・ '+fmtDate(it.date)));
+        cards.appendChild(a);
+      });
+      items.slice(2).forEach(function(it){
+        var li=el('li','pickup-item');
+        var a=el('a','pickup-link');
+        a.href=it.url;
+        a.appendChild(el('span','pickup-date',fmtDate(it.date)));
+        a.appendChild(el('span','pickup-site',it.site));
+        a.appendChild(el('span','pickup-name',it.title));
+        li.appendChild(a);
+        list.appendChild(li);
+      });
+      document.getElementById('pickup').hidden=false;
+    })
+    .catch(function(){/* ピックアップ枠は非表示のまま */});
+})();
 </script>
 </body>
 </html>

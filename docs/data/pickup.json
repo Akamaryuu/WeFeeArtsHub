@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-16T04:07:13+09:00",
+  "items": [
+    {
+      "site": "YouTube",
+      "title": "Starbound Ceremonial Hunting Caverns(Poison Ixodoom)Boss",
+      "url": "https://www.youtube.com/watch?v=gOOn-ynKM7Y",
+      "date": "2026-12-15T06:14:39+09:00",
+      "description": ""
+    },
+    {
+      "site": "ブログ（赤魔龍の工房）",
+      "title": "覚醒した装備を手に、夕日の砦へ。賞金首 Sunset Hank",
+      "url": "https://akamaryuu.github.io/WeFeeArtsBlogs/guild/starbound-diary-09/",
+      "date": "2026-12-13T01:00:00+09:00",
+      "description": "『Starbound冒険日記』第9回。Rubite採掘とガソリンスタンドで在庫処分、Awakening Stationで装備を覚醒させて、賞金首 Sunset Hank の待つ Fort Nova へ。"
+    },
+    {
+      "site": "note",
+      "title": "頑張った新社会人へ。年末は、ちゃんと休むための作戦会議を",
+      "url": "https://note.com/wefeearts/n/n58ed6fd2c9e3",
+      "date": "2026-12-12T09:33:58+09:00",
+      "description": "0. 配属2か月目の年末とは、どういう時期なのか たとえば、4月に入社して、6か月間の研修がある会社を思い浮かべてください。 研修が終わって配属されたのが10月だとすると、今は配属から2か月目です。 続きをみる"
+    },
+    {
+      "site": "WeFeeArtsLaboratory",
+      "title": "AI思考レベル診断",
+      "url": "https://akamaryuu.github.io/WeFeeArtsLaboratory/ai-level-diagnosis/",
+      "date": "2026-12-10T00:00:00+09:00",
+      "description": "18問のアンケートで、AI活用の思考レベル（検索代替・丸投げ・指揮官・壁打ち・認知の鏡）を診断。4軸レーダーチャート、陥りやすい心理的罠、次のレベルへのプロンプト型付き。"
+    },
+    {
+      "site": "WeFeeArtsLibrary",
+      "title": "Excalibur.js 1.0正式リリース（TypeScript製2Dゲームエンジン）",
+      "url": "https://akamaryuu.github.io/WeFeeArtsLibrary/knowledge/excalibur-js-1-0/",
+      "date": "2026-11-18T00:00:00+09:00",
+      "description": "TypeScript製のOSS 2Dゲームエンジン「Excalibur.js」が1.0正式リリース。BSD 2-Clauseで商用利用可。CLIがMCP経由のAIエージェント連携に対応。"
+    }
+  ]
+}
