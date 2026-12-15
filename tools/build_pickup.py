@@ -78,6 +78,11 @@ def from_atom(site, url):
         desc = summary.text
     elif content is not None and content.text:
         desc = content.text
+    if not desc:
+        # YouTube: media:group/media:description
+        media = entry.find("{http://search.yahoo.com/mrss/}group/{http://search.yahoo.com/mrss/}description")
+        if media is not None and media.text:
+            desc = media.text
     return item(
         site,
         entry.findtext(f"{ATOM}title"),
