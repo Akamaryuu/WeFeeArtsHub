@@ -1,19 +1,26 @@
 {
-  "generated_at": "2026-12-16T04:12:23+09:00",
+  "generated_at": "2026-12-17T08:58:28+09:00",
   "items": [
     {
-      "site": "YouTube",
-      "title": "Starbound Ceremonial Hunting Caverns(Poison Ixodoom)Boss",
-      "url": "https://www.youtube.com/watch?v=gOOn-ynKM7Y",
-      "date": "2026-12-15T06:14:39+09:00",
-      "description": "Starboundのボス戦動画です。 ブログ「赤魔龍の工房」『Starbound冒険日記』連載中 https://akamaryuu.github.io/WeFeeArtsBlogs/"
+      "site": "ブログ（赤魔龍の工房）",
+      "title": "海底都市と廃空母、そして Thalasso。Starforge が目覚めた日",
+      "url": "https://akamaryuu.github.io/WeFeeArtsBlogs/guild/starbound-diary-10/",
+      "date": "2026-12-16T23:00:00+09:00",
+      "description": "『Starbound冒険日記』第10回。Hylotlの海底都市、嵐の海上の廃空母を経て、Thalasso Outpost へ。古代の鍛冶場 Starforge を使わせてもらえることになったが、なぜ呼ばれたのかはまだ分からない。"
     },
     {
-      "site": "ブログ（赤魔龍の工房）",
-      "title": "覚醒した装備を手に、夕日の砦へ。賞金首 Sunset Hank",
-      "url": "https://akamaryuu.github.io/WeFeeArtsBlogs/guild/starbound-diary-09/",
-      "date": "2026-12-13T01:00:00+09:00",
-      "description": "『Starbound冒険日記』第9回。Rubite採掘とガソリンスタンドで在庫処分、Awakening Stationで装備を覚醒させて、賞金首 Sunset Hank の待つ Fort Nova へ。"
+      "site": "YouTube",
+      "title": "Starbound Dreadwing the Conqueror Boss",
+      "url": "https://www.youtube.com/watch?v=9Es52ilTtTQ",
+      "date": "2026-12-16T22:40:30+09:00",
+      "description": "Starboundのボス戦動画です。ドレッドウィング戦。 ブログ「赤魔龍の工房」『Starbound冒険日記』連載中 https://akamaryuu.github.io/WeFeeArtsBlogs/"
+    },
+    {
+      "site": "WeFeeArtsLaboratory",
+      "title": "呼吸リズム・ペーサー",
+      "url": "https://akamaryuu.github.io/WeFeeArtsLaboratory/breathing-pacer/",
+      "date": "2026-12-16T00:00:00+09:00",
+      "description": "画面の円の膨張・収縮に合わせて呼吸するだけの超シンプルツール。息を止めない「ゆっくり（4-6）」が初期設定で、集中リセット（4-4-4）・リラックス（4-7-8）・ボックス呼吸にも切替可能。"
     },
     {
       "site": "note",
@@ -21,13 +28,6 @@
       "url": "https://note.com/wefeearts/n/n58ed6fd2c9e3",
       "date": "2026-12-12T09:33:58+09:00",
       "description": "0. 配属2か月目の年末とは、どういう時期なのか たとえば、4月に入社して、6か月間の研修がある会社を思い浮かべてください。 研修が終わって配属されたのが10月だとすると、今は配属から2か月目です。 続きをみる"
-    },
-    {
-      "site": "WeFeeArtsLaboratory",
-      "title": "AI思考レベル診断",
-      "url": "https://akamaryuu.github.io/WeFeeArtsLaboratory/ai-level-diagnosis/",
-      "date": "2026-12-10T00:00:00+09:00",
-      "description": "18問のアンケートで、AI活用の思考レベル（検索代替・丸投げ・指揮官・壁打ち・認知の鏡）を診断。4軸レーダーチャート、陥りやすい心理的罠、次のレベルへのプロンプト型付き。"
     },
     {
       "site": "WeFeeArtsLibrary",
